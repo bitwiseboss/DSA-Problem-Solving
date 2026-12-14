@@ -24,6 +24,27 @@ Stack & Queue| Upcoming
 Trees & Graphs| Upcoming
 Dynamic Programming| Upcoming
 
+📚 Topics Covered
+
+Topic| Problems Solved
+Arrays| 2
+Strings| 0
+Two Pointers| 2
+Sliding Window| 0
+Binary Search| 0
+Linked Lists| 0
+Stack & Queue| 0
+Trees & Graphs| 0
+Dynamic Programming| 0
+
+🏆 Problems Solved
+
+#| Problem| Technique| Difficulty
+1| Move Zeroes| Two Pointers| Easy
+2| Sort Colors| Dutch National Flag| Medium
+
+Total Problems Solved: 2
+
 🛠️ Language Used
 
 - C++
